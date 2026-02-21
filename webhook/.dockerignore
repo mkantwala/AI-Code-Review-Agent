@@ -1,0 +1,15 @@
+.env
+.env.*
+*.pyc
+__pycache__
+.git
+.gitignore
+*.md
+.dockerignore
+# Avoid unnecessary build context and accidental change triggers
+*.py[cod]
+*$py.class
+.venv
+env/
+venv/
+.pytest_cache/

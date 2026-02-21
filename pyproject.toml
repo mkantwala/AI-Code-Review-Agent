@@ -1,0 +1,18 @@
+[project]
+name = "code-review-agent"
+version = "0.1.0"
+description = "AI-powered Code Review Agent for GitHub Pull Requests"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.123.10",
+    "google-adk>=1.21.0",
+    "google-cloud-secret-manager>=2.25.0",
+    "pygithub>=2.8.1",
+    "uvicorn>=0.38.0",
+    "google-cloud-aiplatform>=1.128.0",
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+    "python-dotenv>=1.0.0",
+    "tiktoken>=0.12.0",
+]
